@@ -11,6 +11,7 @@
 <meta property="og:type" content="website">
 <meta name="color-scheme" content="light dark">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/familjen-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -18,8 +19,8 @@
 <header class="top">
   <div class="wrap top-inner">
     <a class="brand" href="/" aria-label="Mentalibra home">
-      <svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><use href="#scale"/></svg>
-      <span>Mentalibra</span>
+      <svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><use href="#mark"/></svg>
+      <span>mentalibra</span>
     </a>
     <nav aria-label="Main">
       <a href="#what">What it does</a>
@@ -33,7 +34,8 @@
 <main>
 
 <section class="hero">
-  <div class="wrap">
+  <div class="wrap hero-grid">
+    <div class="hero-text">
     <p class="eyebrow">Free and open source · in early development</p>
     <h1>Family life runs on lists nobody sees.<br><span>Let's share them fairly.</span></h1>
     <p class="lead">Mentalibra is a calm, private organizer for your household. It keeps appointments, tasks and the many small things to remember in one place, makes visible who carries what, and helps share the load more evenly. Its assistant runs on your own devices, never in the cloud.</p>
@@ -41,6 +43,22 @@
       <a class="btn primary" href="#what">See how it works</a>
       <a class="btn" href="https://github.com/mentalibra/mentalibra">Follow on GitHub</a>
     </div>
+    </div>
+    <figure class="hero-pic" aria-label="Illustration: the tasks of a household shared among its members">
+      <svg viewBox="0 0 400 360" aria-hidden="true">
+        <circle class="c1" cx="160" cy="150" r="110"/>
+        <circle class="c2" cx="250" cy="150" r="110"/>
+        <circle class="c3" cx="205" cy="230" r="110"/>
+      </svg>
+      <ul class="chips">
+        <li class="k1"><i></i>Dentist, Tue 9:00</li>
+        <li class="k2"><i></i>Sign school trip form</li>
+        <li class="k3"><i></i>Gift for grandma</li>
+        <li class="k1"><i></i>Winter shoes, size 31</li>
+        <li class="k3"><i></i>Evening for the two of us</li>
+      </ul>
+      <figcaption>Example only</figcaption>
+    </figure>
   </div>
 </section>
 
@@ -142,19 +160,16 @@
 
 <footer>
   <div class="wrap foot">
-    <p><strong>Mentalibra</strong> · free and open source under the <a href="https://github.com/mentalibra/mentalibra/blob/main/LICENSE">AGPL-3.0</a></p>
+    <p><strong class="wm">mentalibra</strong> · free and open source under the <a href="https://github.com/mentalibra/mentalibra/blob/main/LICENSE">AGPL-3.0</a></p>
     <p>This website uses no cookies, no trackers and no external fonts.</p>
   </div>
 </footer>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="scale" viewBox="0 0 64 64">
-    <g fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M32 10v42M20 52h24M12 20h40"/>
-      <path d="M12 20l-7 16h14zM52 20l-7 16h14z"/>
-      <path d="M5 36a7 4 0 0 0 14 0M45 36a7 4 0 0 0 14 0"/>
-    </g>
-    <circle cx="32" cy="10" r="4" fill="currentColor"/>
+  <symbol id="mark" viewBox="0 0 64 64">
+    <circle cx="24" cy="25" r="15" fill="#ff6a4d"/>
+    <circle cx="40" cy="25" r="15" fill="#ffc23d" opacity=".9"/>
+    <circle cx="32" cy="39" r="15" fill="#2bb3a3" opacity=".85"/>
   </symbol>
 </svg>
 </body>
