@@ -62,6 +62,10 @@ section { padding: clamp(3.5rem, 7vw, 6rem) 0; }
 nav { display: flex; gap: 0.3rem 1.4rem; flex-wrap: wrap; }
 nav a { color: #e6dcf2; text-decoration: none; font-weight: 500; padding: 0.4rem 0; }
 nav a:hover { color: var(--sun); }
+.top nav:first-of-type { margin-left: auto; }
+.langs { gap: 0.25rem; }
+.langs a { font-size: 0.85rem; font-weight: 700; letter-spacing: 0.04em; padding: 0.25rem 0.5rem; border-radius: 999px; }
+.langs a[aria-current] { background: rgba(255,255,255,0.14); color: #fff; }
 
 /* Hero */
 .hero { background: var(--plum); color: #fff; padding-top: clamp(2.5rem, 6vw, 5rem); position: relative; overflow: hidden; }
@@ -146,7 +150,7 @@ nav a:hover { color: var(--sun); }
 .steps li.done::before { background: var(--teal); border-color: var(--teal); }
 .steps li.now::before { border-color: var(--coral); background: var(--sun); }
 .steps li.now span { color: var(--ink); font-weight: 700; }
-.steps li.now span::after { content: "now"; margin-left: 0.6rem; font-size: 0.8rem; font-weight: 700; color: var(--plum); background: var(--sun); padding: 0.1rem 0.6rem; border-radius: 999px; }
+.steps .tag { white-space: nowrap; margin-left: 0.3rem; font-size: 0.8rem; font-weight: 700; color: var(--plum); background: var(--sun); padding: 0.1rem 0.6rem; border-radius: 999px; }
 .status .btn.primary { color: #2a1d3d; }
 
 /* Footer */
